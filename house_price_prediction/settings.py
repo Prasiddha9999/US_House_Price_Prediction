@@ -23,9 +23,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-!^(f6-!uoy%i8k=zmh-yf@agtusf)op#3ag&q&s!i!)yv6208q'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['houseprice.regmicode.com', 'www.houseprice.regmicode.com']
+
 
 
 # Application definition
