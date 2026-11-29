@@ -165,3 +165,14 @@ local_settings.py
 *.bak
 *.backup
 *.tmp
+db.sqlite3-*
+tmp/
+public/
+error_log
+*.pyc
+.htaccess
+cgi-bin/
+.well-known/
+*.zip
+*.keras
+*.h5

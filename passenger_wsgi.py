@@ -1,13 +1,13 @@
-import os
 import sys
+import os
 
+# Full path to your Portfolio directory
+project_home = '/home3/regmipra/houseprice.regmicode.com'
+if project_home not in sys.path:
+    sys.path.insert(0, project_home)
 
-sys.path.insert(0, os.path.dirname(__file__))
+# Set Django settings module
+os.environ['DJANGO_SETTINGS_MODULE'] = 'house_price_prediction.settings'  # Replace 'house_price_prediction' if your project folder is named differently
 
-
-def application(environ, start_response):
-    start_response('200 OK', [('Content-Type', 'text/plain')])
-    message = 'It works!\n'
-    version = 'Python v' + sys.version.split()[0] + '\n'
-    response = '\n'.join([message, version])
-    return [response.encode()]
+from django.core.wsgi import get_wsgi_application
+application = get_wsgi_application()
